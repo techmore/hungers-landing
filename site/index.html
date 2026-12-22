@@ -5,8 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Hungers — Discipleship of Attention</title>
   <meta name="description" content="Explore everyday struggles with attention, the Christian promise of grace, and a possible weekly rhythm of conversation, rest and worship.">
+  <link rel="canonical" href="https://techmore.github.io/hungers-landing/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Hungers">
+  <meta property="og:title" content="The Hungers — Discipleship of Attention">
+  <meta property="og:description" content="Explore everyday struggles with attention, the Christian promise of grace, and a possible weekly rhythm of conversation, rest and worship.">
+  <meta property="og:url" content="https://techmore.github.io/hungers-landing/">
+  <meta property="og:image" content="https://techmore.github.io/hungers-landing/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A winding path through fields of wheat and poppies at sunrise.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/sun.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -16,8 +27,8 @@
     <nav aria-label="Sections">
       <a href="#attention">For Visitors</a>
       <a href="#hungers">Meet the Hungers</a>
-      <a href="#leaders">For Leaders</a>
       <a href="#invitation">Weekly rhythm</a>
+      <a href="#leaders">For Leaders</a>
       <a href="church.html">Becoming a church</a>
     </nav>
   </div>
@@ -32,7 +43,10 @@
         <p class="question">Which ones get to shape your life?</p>
         <a class="button" href="#attention">Begin the reflection <span aria-hidden="true">↓</span></a>
       </div>
-      <img class="landscape" src="assets/path.webp" width="1024" height="1024" alt="Two swallows fly over a winding path through fields of wheat and poppies at sunrise.">
+      <picture>
+        <source srcset="assets/path.avif" type="image/avif">
+        <img class="landscape" src="assets/path.webp" width="1024" height="1024" alt="Two swallows fly over a winding path through fields of wheat and poppies at sunrise.">
+      </picture>
     </div>
   </section>
   <section id="attention" class="reading">
@@ -55,7 +69,7 @@
         <p>Each demon is captive to the very thing it offers. Open a portrait to see the scene, read an everyday example and consider a question if you like.</p>
       </div>
       <div class="voices">
-        <details>
+        <details id="gnosis">
           <summary>
             <img src="assets/gnosis.webp" width="104" height="104" loading="lazy" alt="A horned scholar with many fiery eyes looms over an open book.">
             <span><b>Gnosis</b>Looking for more information to put off a decision.</span>
@@ -65,7 +79,7 @@
           <p class="reflection">If you’d like to reflect</p>
           <p>What could you say even if you feel unprepared?</p>
         </details>
-        <details>
+        <details id="hubris">
           <summary>
             <img src="assets/hubris.webp" width="104" height="104" loading="lazy" alt="A crowned demon in gilded armor lifts his chin in contempt.">
             <span><b>Hubris</b>Taking pleasure in feeling superior, even when nobody sees.</span>
@@ -75,7 +89,7 @@
           <p class="reflection">If you’d like to reflect</p>
           <p>What might your neighbor have noticed that you missed?</p>
         </details>
-        <details>
+        <details id="gula">
           <summary>
             <img src="assets/gula.webp" width="104" height="104" loading="lazy" alt="A crimson demon opens its enormous fanged jaws.">
             <span><b>Gula</b>Reaching for more long after the pleasure has faded.</span>
@@ -85,7 +99,7 @@
           <p class="reflection">If you’d like to reflect</p>
           <p>When did you most enjoy what you were eating?</p>
         </details>
-        <details>
+        <details id="nectar">
           <summary>
             <img src="assets/nectar.webp" width="104" height="104" loading="lazy" alt="A horned figure exhales violet smoke above a golden chalice.">
             <span><b>Nectar</b>Using a little relief to keep a painful feeling at a distance.</span>
@@ -95,7 +109,7 @@
           <p class="reflection">If you’d like to reflect</p>
           <p>Who could you talk to about the goodbye?</p>
         </details>
-        <details>
+        <details id="flicker">
           <summary>
             <img src="assets/flicker.webp" width="104" height="104" loading="lazy" alt="A fallen angel’s face splinters into fiery shards.">
             <span><b>Flicker</b>Letting the next small distraction choose where your attention goes.</span>
@@ -105,7 +119,7 @@
           <p class="reflection">If you’d like to reflect</p>
           <p>What did you hope to do with those minutes?</p>
         </details>
-        <details>
+        <details id="hollow">
           <summary>
             <img src="assets/hollow.webp" width="104" height="104" loading="lazy" alt="Two points of light stare out from a horned hood.">
             <span><b>Hollow</b>Pulling away from people even when you want company.</span>
@@ -115,7 +129,7 @@
           <p class="reflection">If you’d like to reflect</p>
           <p>Whose company would feel easy today?</p>
         </details>
-        <details>
+        <details id="echo">
           <summary>
             <img src="assets/echo.webp" width="104" height="104" loading="lazy" alt="A red-haired demon peers into a shattered hand mirror.">
             <span><b>Echo</b>Needing an audience for an experience to feel worthwhile.</span>
@@ -125,7 +139,7 @@
           <p class="reflection">If you’d like to reflect</p>
           <p>What would you want to remember if nobody else ever saw it?</p>
         </details>
-        <details>
+        <details id="avaritia">
           <summary>
             <img src="assets/avaritia.webp" width="104" height="104" loading="lazy" alt="A green-skinned demon clutches gold coins to his chest.">
             <span><b>Avaritia</b>Collecting more things in the hope of finally feeling secure.</span>
@@ -154,7 +168,7 @@
       <h2>One way a week could look</h2>
       <p>Come as you are. We want to follow Jesus and make room at the table for anyone who wants food and company. You can listen without speaking, reading aloud, telling your story or joining in prayer or worship.</p>
       <p>Every gathering and day below is a proposal. Nothing has started or been scheduled. Come to whichever interests you, with no preparation required.</p>
-      <p>These are possibilities to choose from. We’d hope to begin with two, Sunday worship and a Thursday meal, and add others only as people have the energy. At least one day each week would stay free of gatherings so hosts can rest.</p>
+      <p>These are possibilities to choose from. If this goes ahead, it might begin with just two, perhaps Sunday worship and a Thursday meal. Others could follow if people had the energy. At least one day each week would stay free of gatherings so hosts can rest.</p>
       <div class="rhythm">
         <h3>Sunday · Christian worship</h3>
         <p>The week begins here. Christians have long gathered on Sunday, the first day of the week, to celebrate the resurrection of Jesus. The vision is to worship him together through Scripture, prayer and an established Christian liturgy.</p>
@@ -168,7 +182,7 @@
         <p>Bring a struggle or just sit with others. There’d be room to talk about loneliness, strained relationships or addictions involving alcohol, other drugs or gambling. We’d listen without judgment and ask what support would help, perhaps company over a meal.</p>
         <p>Sharing would always be your choice. This is an idea for mutual support. We wouldn’t diagnose anyone or provide clinical care. Before starting, we’d agree how to protect people’s privacy, when a safety concern has to be shared and where to turn for professional help.</p>
         <h3>Thursday · The Hungers in everyday life</h3>
-        <p>Over food, we could explore one Hunger in depth. When does wanting to be seen turn into the vice of vanity? With <a href="#hungers">Echo</a> in mind, we might ask how performing for an audience affects a friendship and what loving that friend could look like instead. We’d finish with grace. God’s love doesn’t depend on getting this right.</p>
+        <p>Over food, we could explore one Hunger in depth. When does wanting to be seen turn into the vice of vanity? With <a href="#echo">Echo</a> in mind, we might ask how performing for an audience affects a friendship and what loving that friend could look like instead. We’d finish with grace. God’s love doesn’t depend on getting this right.</p>
         <p>The Hungers are optional stories for exploring desire and choice. Recognizing a pattern doesn’t mean someone has an addiction.</p>
         <h3>Friday · A candlelit wind-down</h3>
         <p>We might light candles, share a simple meal and let the week settle. There’d be no study to finish or question to answer.</p>

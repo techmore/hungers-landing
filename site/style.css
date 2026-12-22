@@ -24,6 +24,7 @@ nav a:last-child:hover{background:#ffffff12}
 .hero{padding:clamp(42px,4.3vw,68px) 0}
 .landscape{width:46%;height:auto;mix-blend-mode:lighten}
 .hero>div{width:54%}
+.hero picture{display:contents}
 p{margin:0 0 1.1em}
 .label{font: .84rem/1.5 Label,Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;color:var(--accent);gap:16px}
 .hero .label:before,.ornament:before,.ornament:after{content:'';width:58px;height:1px;background:currentColor}
