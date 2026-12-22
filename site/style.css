@@ -128,3 +128,7 @@ nav [aria-current="page"]{text-decoration:underline}
   nav a:last-child{grid-column:1/-1;justify-self:center;padding:8px 18px;border:1px solid #efc58488;margin-top:4px}
   nav a{display:grid;place-items:center;min-height:40px}
 }
+
+.rhythm{margin:32px 0;text-align:left}
+.rhythm h3{color:var(--gold);font:normal clamp(1.6rem,3vw,2rem)/1.2 Book,Georgia,serif;margin:0 0 8px}
+.rhythm p{text-wrap:pretty}
