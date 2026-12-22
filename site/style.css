@@ -95,3 +95,16 @@ summary{font-size:1rem;gap:12px;align-items:flex-start}
 summary b{font-size:1.85rem}
 summary img{margin-top:5px}
 }
+
+/* Hosting notes */
+.host-link{border-block:1px solid #bdab95;margin:32px 0 12px;padding:24px 0}
+.host-link a{display:inline-block;color:var(--accent);font:1.12rem/1.5 Label,Arial,sans-serif}
+.hosting .opening,.hosting footer{text-align:center;text-wrap:pretty}
+.hosting h1{font-size:clamp(3rem,8vw,6.5rem);line-height:.98;margin:24px 0 32px}
+.hosting .opening p:last-child{margin:0;color:#f6eadf}
+.notes h2{font-size:clamp(2.45rem,5vw,3.5rem)}
+.notes h2:not(:first-of-type){margin-top:64px;border-top:1px solid #bdab95;padding-top:52px}
+.notes h3{font:normal 1.15rem/1.4 Label,Arial,sans-serif;color:var(--accent);margin:32px 0 8px}
+.hosting footer .pull{margin:18px auto 32px}
+.hosting footer a{font:1rem Label,Arial,sans-serif}
+.hosting nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px}
