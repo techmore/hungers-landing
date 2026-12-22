@@ -44,19 +44,24 @@ h2{font-size:clamp(2.8rem,4.8vw,4.25rem);margin-bottom:32px}
 .reading .label{justify-content:center}
 .pull{font-size:clamp(1.8rem,2.6vw,2.3rem);margin:1.25em auto 0}
 #hungers{background:#f4ebdc}
-.split{padding:95px 0;display:grid;grid-template-columns:39% 51%;justify-content:space-between}
+.gallery{padding:85px 0 95px}
+.introduction{max-width:710px;margin:0 auto 48px;text-align:center;text-wrap:pretty}
+.introduction .label{justify-content:center}
+.voices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5%;align-items:start}
 details{border-top:1px solid #bdab95}
-details:last-child{border-bottom:1px solid #bdab95}
-summary{cursor:pointer;font:2rem/1.2 Book,Georgia,serif;padding:17px 4px;gap:16px}
+summary{cursor:pointer;padding:22px 0;gap:20px;line-height:1.45;font-size:1.05rem}
 summary::-webkit-details-marker{display:none}
-summary span{font:.96rem Label,Arial,sans-serif;margin-left:auto;color:var(--accent)}
-summary:after{content:'+';font:1.45rem Georgia;color:var(--accent)}
+summary img{width:23%;max-width:132px;height:auto;border-radius:18% 18% 3px 3px;flex:none}
+summary b{display:block;font:2.3rem/1.15 Book,Georgia,serif;margin-bottom:5px}
+summary:after{content:'+';font:1.6rem Georgia;color:var(--accent);margin-left:auto}
 details[open] summary:after{content:'−'}
-summary:hover{color:var(--accent)}
-details p{font-size:1.08rem;padding:0 4px 10px}
-details em{display:block;margin-bottom:10px}
+summary:hover b{color:var(--accent)}
+.scene{display:block;width:100%;max-width:437px;height:auto;margin:0 auto 22px;border-radius:4px}
+details p{font-size:1.08rem;margin-bottom:1.25em}
+details em{display:block;margin-bottom:12px}
+details .reflection{font:1rem Label,Arial,sans-serif;color:var(--accent);margin-bottom:4px}
 #invitation img{margin-bottom:20px}
-#invitation a{display:inline-block;margin-top:60px;font:1rem Label,Arial,sans-serif}
+#leaders a[href="#top"]{display:inline-block;margin-top:18px;font:1rem Label,Arial,sans-serif}
 @media(max-width:1000px){
 .wrap{width:90%}
 nav{font-size:.9rem;gap:17px}
@@ -74,7 +79,8 @@ nav a:last-child{padding:0;border:0}
 h1{font-size:clamp(3rem,15vw,6rem);margin:14px 0 18px}
 .intro{margin-inline:auto}
 .landscape{width:min(92%,460px)}
-.split{display:block;padding:60px 0;width:min(86%,600px)}
+.gallery{padding:60px 0;width:min(86%,600px)}
+.voices{display:block}
 .reading{padding:56px 0 64px}
 }
 @media(max-width:540px){
@@ -85,6 +91,7 @@ nav a,nav a:last-child{padding:7px 0}
 .label{font-size:.73rem}
 .intro{font-size:1.1rem}
 .question{font-size:1.38rem}
-summary{font-size:1.65rem;gap:8px;flex-wrap:wrap}
-summary span{font-size:.84rem}
+summary{font-size:1rem;gap:12px;align-items:flex-start}
+summary b{font-size:1.85rem}
+summary img{margin-top:5px}
 }
