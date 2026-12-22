@@ -9,6 +9,7 @@ Only `site/` is served. No build step, client scripts, tracking, or remote fonts
 | `site/index.html` | Reflection, the eight Hungers, the proposed week and a section for leaders |
 | `site/hosting.html` | Questions for people starting or hosting a gathering |
 | `site/church.html` | Possible steps toward a congregation, with Bucks County resources |
+| `site/bucks-county.html` | Counts of religious tax-exempt parcels, from May 2026 county data. Leave out addresses and lists of congregations by faith. |
 
 ## Local preview
 
@@ -16,7 +17,7 @@ From the project root run `python3 -m http.server 4173 --bind 127.0.0.1 --direct
 
 ## Editing
 
-- All pages share `site/style.css`. When it changes, raise the number in `style.css?v=2` on all three pages so returning visitors don’t get the old styles from their cache. Keep links relative so the site works under a project path. Only the canonical and social sharing tags use the full public address, so update them if the site moves.
+- All pages share `site/style.css`. When it changes, raise the number in `style.css?v=3` on every page so returning visitors don’t get the old styles from their cache. Keep links relative so the site works under a project path. Only the canonical and social sharing tags use the full public address, so update them if the site moves.
 - The proposed week starts with Sunday and keeps at least one day free for hosts. When it changes, check that all three pages still agree.
 - Recheck the legal, tax and county links in `site/church.html` from time to time. The links were last tested in December 2026, but the legal and tax wording has not had professional review. Future essays can live in their own HTML files under `site/`.
 - Each Hunger has one details element. Edit, reorder, duplicate or remove these blocks and keep each `id`, because other pages link to them. The names, appetites, scenes and whispers are provisional. Hollow and Avaritia have new draft whispers. Keep the distinction between private superiority and seeking an audience.

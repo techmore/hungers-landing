@@ -133,3 +133,23 @@ nav [aria-current="page"]{text-decoration:underline}
 .rhythm{margin:32px 0;text-align:left}
 .rhythm h3{color:var(--gold);font:normal clamp(1.6rem,3vw,2rem)/1.2 Book,Georgia,serif;margin:0 0 8px}
 .rhythm p{text-wrap:pretty}
+
+
+/* Bucks County tally */
+.tally{margin:28px 0;padding:0;list-style:none;border-bottom:1px solid #bdab95}
+.row{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:baseline;flex:1;min-width:0}
+.tally summary{padding:16px 0}
+.tally summary b{font-size:1.65rem;margin:0}
+.church .row strong{font:1.15rem Label,Arial,sans-serif;color:inherit;font-variant-numeric:tabular-nums}
+.bar-track{grid-column:1/-1;height:8px}
+.bar-track i{display:block;height:100%;background:var(--accent);border-radius:0 4px 4px 0}
+.county details>:not(summary){scroll-margin-top:110px}
+.county details ul{padding-left:1.2em;margin:0 0 1.25em}
+.county details li{margin-bottom:.4em;font-size:1.08rem}
+.traditions{border:0}
+.church .traditions li{padding:0;margin-bottom:14px}
+.county table{width:100%;border-collapse:collapse;font-size:1rem;margin-bottom:24px}
+.county th,.county td{padding:7px 0;border-bottom:1px solid #bdab9566;text-align:right;font-weight:normal;font-variant-numeric:tabular-nums}
+.county th:first-child{text-align:left}
+.county th+th,.county td{padding-left:14px}
+.county thead th{font:.95rem Label,Arial,sans-serif;color:var(--accent)}
