@@ -108,3 +108,23 @@ summary img{margin-top:5px}
 .hosting footer .pull{margin:18px auto 32px}
 .hosting footer a{font:1rem Label,Arial,sans-serif}
 .hosting nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px}
+
+/* Church pathway and navigation */
+.church h1{text-wrap:balance;font-size:clamp(3rem,7vw,5.2rem)}
+.church ol{padding-left:1.45em}
+.church li{padding-left:.35em;margin-bottom:1em}
+.church li::marker,.church strong{font:1.15rem Label,Arial,sans-serif;color:var(--accent)}
+nav [aria-current="page"]{text-decoration:underline}
+@media(max-width:1150px){
+  nav{gap:16px}
+  .bar{flex-wrap:wrap}
+}
+@media(max-width:960px){
+  .bar{flex-direction:column;justify-content:center;padding:16px 0;gap:12px}
+  nav{flex-wrap:wrap;justify-content:center}
+}
+@media(max-width:540px){
+  nav,.hosting nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;gap:0 8px}
+  nav a:last-child{grid-column:1/-1;justify-self:center;padding:8px 18px;border:1px solid #efc58488;margin-top:4px}
+  nav a{display:grid;place-items:center;min-height:40px}
+}
